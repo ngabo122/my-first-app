@@ -1,29 +1,21 @@
 const skills = [
-  { id: 1, name: 'HTML - 5', percentage: 90, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg' },
-  { id: 2, name: 'CSS - 3', percentage: 80, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg' },
-  { id: 3, name: 'Tailwind CSS', percentage: 80, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg' },
-  { id: 4, name: 'Java Script', percentage: 60, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
-  { id: 5, name: 'React', percentage: 60, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
-  { id: 6, name: 'Figma', percentage: 90, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg' },
-  { id: 7, name: 'Adobe Photoshop', percentage: 65, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg' },
-  { id: 8, name: 'Adobe Illustrator', percentage: 70, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg' },
+  { id: 1, name: 'HTML - 5', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg' },
+  { id: 2, name: 'CSS - 3', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg' },
+  { id: 3, name: 'Tailwind CSS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg' },
+  { id: 4, name: 'Java Script', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
+  { id: 5, name: 'React', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
+  { id: 6, name: 'Figma', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg' },
+  { id: 7, name: 'Adobe Photoshop', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg' },
+  { id: 8, name: 'Adobe Illustrator', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg' },
 ];
 
-function SkillCard({ name, percentage, icon }) {
+function SkillCard({ name, icon }) {
   return (
     <div className="flex items-center gap-5 mb-8">
       <div className="w-16 h-16 md:w-20 md:h-20 rounded-full border-2 border-gray-500 flex items-center justify-center bg-[#1e2d3d] flex-shrink-0">
         <img src={icon} alt={name} className="w-10 h-10 md:w-12 md:h-12" />
       </div>
-      <div className="flex-1">
-        <h3 className="text-white text-lg md:text-xl font-semibold mb-2">{name}</h3>
-        <div className="flex items-center gap-4">
-          <div className="flex-1 bg-[#2a3a4a] rounded-full h-2.5">
-            <div className="h-2.5 bg-cyan-400 rounded-full" style={{ width: `${percentage}%` }} />
-          </div>
-          <span className="text-white text-sm w-10">{percentage}%</span>
-        </div>
-      </div>
+      <h3 className="text-white text-lg md:text-xl font-semibold">{name}</h3>
     </div>
   );
 }
